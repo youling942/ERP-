@@ -1,0 +1,95 @@
+{
+  "source_pdf": "ERP規劃師_參考題型202509_V06.pdf",
+  "question_records": 443,
+  "unique_question_numbers": 441,
+  "duplicates": {
+    "206": 2,
+    "411": 2
+  },
+  "chapters": [
+    {
+      "id": "C1",
+      "index": 1,
+      "title": "第一章 企業資源規劃簡介",
+      "count": 5
+    },
+    {
+      "id": "C2",
+      "index": 2,
+      "title": "第二章 企業流程管理與ERP",
+      "count": 5
+    },
+    {
+      "id": "C3",
+      "index": 3,
+      "title": "第三章 銷售與配銷模組",
+      "count": 66
+    },
+    {
+      "id": "C4",
+      "index": 4,
+      "title": "第四章 生產規劃與控制",
+      "count": 55
+    },
+    {
+      "id": "C5",
+      "index": 5,
+      "title": "第五章 企業之採購管理",
+      "count": 48
+    },
+    {
+      "id": "C6",
+      "index": 6,
+      "title": "第六章 庫存管理系統",
+      "count": 77
+    },
+    {
+      "id": "C7",
+      "index": 7,
+      "title": "第七章 財會作業流程",
+      "count": 41
+    },
+    {
+      "id": "C8",
+      "index": 8,
+      "title": "第八章 成本控制模組",
+      "count": 49
+    },
+    {
+      "id": "C9",
+      "index": 9,
+      "title": "第九章 人力資源模組",
+      "count": 32
+    },
+    {
+      "id": "C10",
+      "index": 10,
+      "title": "第十章 系統評選",
+      "count": 5
+    },
+    {
+      "id": "C11",
+      "index": 11,
+      "title": "第十一章 系統導入",
+      "count": 5
+    },
+    {
+      "id": "C12",
+      "index": 12,
+      "title": "第十二章 ERP 系統導入的兩個案例",
+      "count": 5
+    },
+    {
+      "id": "C13",
+      "index": 13,
+      "title": "第十三章 從ERP 到企業E 化",
+      "count": 5
+    },
+    {
+      "id": "C14",
+      "index": 14,
+      "title": "第十四章 電腦網路與ERP 系統",
+      "count": 45
+    }
+  ]
+}

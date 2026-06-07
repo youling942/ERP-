@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ERP 規劃師刷題網</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-block">
+      <div class="eyebrow">ERP 規劃師證照</div>
+      <h1>ERP 規劃師刷題網</h1>
+      <p>依 PDF 章節分類，支援總測驗、章節練習與錯題複習。資料會儲存在本機瀏覽器，不需要後端。</p>
+    </div>
+    <div class="header-actions">
+      <button class="ghost" id="homeBtn">首頁</button>
+      <button class="ghost" id="wrongBtn">錯題區 <span id="wrongBadge">0</span></button>
+      <button class="primary" id="allQuizBtn">總測驗</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel stats-panel" id="statsPanel"></section>
+
+    <section id="homeView" class="view active">
+      <div class="section-title-row">
+        <div>
+          <h2>依章節刷題</h2>
+          <p>選擇章節後會使用該章全部題目。總測驗會包含所有題目。</p>
+        </div>
+        <label class="toggle-line">
+          <input type="checkbox" id="shuffleToggle" checked />
+          隨機出題
+        </label>
+      </div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+    </section>
+
+    <section id="quizView" class="view">
+      <div class="quiz-topbar">
+        <div>
+          <div class="eyebrow" id="quizModeLabel"></div>
+          <h2 id="quizTitle">測驗</h2>
+        </div>
+        <button class="ghost danger" id="exitQuizBtn">離開測驗</button>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progressText">0 / 0</span>
+          <span id="scoreText">答對 0 題</span>
+        </div>
+        <div class="progress-bar"><div id="progressBar"></div></div>
+      </div>
+      <article class="question-card">
+        <div class="question-meta" id="questionMeta"></div>
+        <h3 id="questionText"></h3>
+        <div class="choices" id="choicesBox"></div>
+        <div class="feedback hidden" id="feedbackBox"></div>
+        <button class="primary wide" id="mainActionBtn">提交答案</button>
+      </article>
+    </section>
+
+    <section id="wrongView" class="view">
+      <div class="section-title-row">
+        <div>
+          <h2>錯題區</h2>
+          <p>這裡會列出你曾經答錯過的題目，重整網頁後仍會保留。</p>
+        </div>
+        <div class="wrong-actions">
+          <button class="ghost" id="practiceWrongBtn">練習全部錯題</button>
+          <button class="ghost danger" id="clearWrongBtn">清空錯題</button>
+        </div>
+      </div>
+      <div id="wrongList" class="wrong-list"></div>
+    </section>
+
+    <section id="resultView" class="view">
+      <article class="panel result-panel">
+        <div class="eyebrow">測驗結果</div>
+        <h2 id="resultTitle">完成</h2>
+        <p id="resultSummary"></p>
+        <div class="result-actions">
+          <button class="primary" id="restartBtn">再做一次</button>
+          <button class="ghost" id="goWrongAfterResultBtn">查看錯題區</button>
+          <button class="ghost" id="backHomeAfterResultBtn">回首頁</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>GitHub Pages 可直接部署：上傳整個資料夾即可。</span>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
